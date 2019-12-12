@@ -14,6 +14,8 @@ We did functions such as mul, div, plus and more that you can use in Complex Fun
 
 
 **GUI:**
+Functions gui class implements interface functions that represents a collection of functions that can save them in a file, upload a file and display in a graphical window. We used library StdDraw. We did functions such as: saveToFile, drwaFunctions – by given params it draw the fuction in graphical window and more.
+To create the object you need to do a text file with functions, then update the file name in the constructor and then initialize the drawing function.
 
 
 
